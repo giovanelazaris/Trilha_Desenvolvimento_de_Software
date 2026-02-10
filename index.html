@@ -1,11 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+    <h1>Aula 01</h1>
 </body>
+<script>
+    let poloPreta = 49.90 //number
+    let modeloCamisa = 'Gola Redonda' //string
+    let eUmaCamiseta = true //boolean
+    // não é recomendado utilizar o var, o correto é utiliar o let
+
+    let soma = 5 + 2
+    console.log(soma)
+    let aoQuadrado = Math.pow(4,3) //potenciacao
+    console.log(aoQuadrado)
+
+    let camisaPreta = 49.99
+    let camisaAzul = 29.99
+    let camisaBranca = 39.99
+    let camisaCiza = 45.99
+
+    let somaProdutos = camisaPreta + camisaAzul + camisaBranca + camisaCiza
+    let diferencaCamisaPretaCamisaAzul = camisaPreta - camisaAzul
+    console.log(`A soma total de todas as camisas é R$ ${somaProdutos}`)
+    console.log(`A diferença de preço da camisa preta para a azul é de R$ ${diferencaCamisaPretaCamisaAzul.toFixed(2)}`)
+</script>
 </html>
